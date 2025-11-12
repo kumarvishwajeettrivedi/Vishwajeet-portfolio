@@ -1,0 +1,136 @@
+.container {
+    width: 100%;
+    text-align: left;
+    padding: clamp(2rem, 6vw, 5rem);
+    position: relative;
+    z-index: 2;
+    transform: translateY(-2vh); /* move text slightly up */
+    transition: transform 0.3s ease;
+  }
+  
+  .name {
+    font-family: 'Kanit', sans-serif;
+    font-weight: 800;
+    color: #cb8a8a;
+    font-size: clamp(2.6rem, 6vw, 4rem);
+    text-shadow:
+      -2px -1px 0 #2f23ae,
+      -4px -1px 0 #bd3562;
+    line-height: 1.1;
+    letter-spacing: 0.03em; /* subtle default letter spacing */
+    margin-bottom: clamp(1rem, 1.8vw, 1.5rem);
+  }
+  
+  .title {
+    font-family: 'Noto Sans', sans-serif;
+    font-weight: 400;
+    font-size: clamp(1.2rem, 3vw, 2rem);
+    color: #000;
+    margin-bottom: clamp(1rem, 2vw, 2rem);
+    letter-spacing: 0.02em;
+  }
+  
+  .desc {
+    font-family: 'Noto Sans', sans-serif;
+    font-weight: 400;
+    font-size: clamp(1rem, 2.3vw, 1.4rem);
+    color: #000;
+    line-height: 1.6;
+    max-width: 900px;
+    margin: 0;
+    letter-spacing: 0.03em;
+  }
+  
+  /* ---------- Desktop enhancements ---------- */
+  @media (min-width: 1024px) {
+    .container {
+      transform: translateY(-5vh); /* move text up slightly more on large screens */
+    }
+  
+    .name,
+    .title,
+    .desc {
+      letter-spacing: 0.08em; /* more spacing between letters on desktop */
+    }
+  }
+  
+  /* ---------- Mobile tweak ---------- */
+  @media (max-width: 768px) {
+    .container {
+      transform: translateY(-14vh); /* slightly higher on mobile view */
+      padding: 3rem 1.5rem;
+    }
+      
+  .name {
+    font-family: 'Kanit', sans-serif;
+    font-weight: 800;
+    color: #cb8a8a;
+    font-size: clamp(2.6rem, 6vw, 4rem);
+    text-shadow:
+      -1px -1px 0 #2f23ae,
+      -2px -1px 0 #bd3562;
+    line-height: 1.1;
+    letter-spacing: 0.03em; /* subtle default letter spacing */
+    margin-bottom: clamp(1rem, 1.8vw, 1.5rem);
+  }
+  }
+  
+  /* Social Circles Container */
+.social-wrapper {
+    margin-top: 5rem;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+  }
+  
+  /* Base Circle Style */
+  .circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    color: white;
+  }
+  
+  /* Individual Platform Colors */
+  .github {
+    background-color: #24292e; /* GitHub dark */
+  }
+  
+  .linkedin {
+    background-color: #0077b5; /* LinkedIn blue */
+  }
+  
+  .leetcode {
+    background: linear-gradient(135deg, #ffa116, #f28d35);
+  }
+  .email {
+    background: linear-gradient(135deg, #564120, #48301a);
+  }
+  
+  /* Icon Styling */
+  .icon {
+    font-size: 1.6rem;
+    transition: transform 0.3s ease;
+  }
+  
+  .circle:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  }
+  
+  .circle:hover .icon {
+    transform: scale(1.1);
+  }
+  
+  /* Hide on mobile */
+  @media (max-width: 768px) {
+    .social-wrapper {
+      display: none;
+    }
+  }
+  

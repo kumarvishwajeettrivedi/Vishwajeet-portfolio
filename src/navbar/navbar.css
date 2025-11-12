@@ -1,0 +1,60 @@
+.capsule-navbar {
+    position: fixed;
+    top: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(203, 138, 138, 0.36);
+    backdrop-filter: blur(8px);
+    border-radius: 9999px;
+    padding: 0.75rem 2.5rem;
+    display: flex;
+    gap: 2rem;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.15);
+    font-weight: 500;
+    color: rgb(107, 36, 36);
+    z-index: 50;
+    font-size: 1.125rem;
+    transition: all 0.3s ease;
+  }
+  
+  .capsule-navbar a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s ease;
+  }
+  
+  .capsule-navbar a:hover {
+    color: rgb(107, 36, 36);
+  }
+  
+  /* ========================= */
+  /* 📱 MOBILE VIEW (Bottom bar) */
+  /* ========================= */
+  @media (max-width: 768px) {
+    .capsule-navbar {
+      top: auto;
+      bottom: 0;
+      z-index: 9999;
+      left: 0;
+      transform: none;
+      width: 100%;
+      justify-content: space-around;
+      border-radius: 20px 20px 0 0; /* curved top-left and top-right only */
+      padding: 0.35rem 0;
+      background-color: rgba(203, 138, 138, 0.9);
+      box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.15);
+      gap: 0;
+    }
+  
+    .capsule-navbar a {
+      flex: 1;
+      text-align: center;
+      padding: 0.65rem 0;
+      border-right: 2px solid rgba(107, 36, 36, 0.6); /* darker divider line */
+    }
+  
+    .capsule-navbar a:last-child {
+      border-right: none;
+    }
+  }
+  

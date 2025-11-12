@@ -1,0 +1,99 @@
+.skills-section {
+    background: #fdf9ec;
+    padding: 0rem 3rem;
+    margin-top: 5%;
+    color: #2b1e1f;
+  }
+  
+  .skills-title {
+    font-size: 2.2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    padding-left: 0.5rem;
+  }
+  
+  /* 🧩 Grid layout */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+  }
+  
+  /* 🧱 Card */
+  .skill-card {
+    background: #f9f3e2;
+    border: 1.5px solid rgba(166, 123, 123, 0.4);
+    border-radius: 1.5rem;
+    padding: 1.5rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+ 
+  
+  .skill-header {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+  }
+  
+  .skill-header h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+  }
+  
+  .skill-icon {
+    color: #865656;
+    background: #f1e6db;
+    border-radius: 50%;
+    padding: 0.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* 💡 Skill chips */
+  .skill-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+  
+  .skill-chip {
+    background: linear-gradient(135deg, #e6d9c5, #f5e4d3);
+    border: 1px solid rgba(166, 123, 123, 0.35);
+    color: #2b1e1f;
+    padding: 0.4rem 0.7rem;
+    border-radius: 9999px;
+    font-size: 0.7rem;
+    font-weight: 500;
+    transition: all 0.25s ease;
+  }
+  
+  .skill-chip:hover {
+    background: #e9dac6;
+    transform: translateY(-2px);
+  }
+  
+  /* ✅ Responsive */
+  @media (max-width: 768px) {
+    .skills-section {
+      padding: 1rem 0.8rem;
+    }
+  
+    .skills-title {
+      font-size: 1.8rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .skills-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .skill-card {
+      border-radius: 1rem;
+      padding: 1.2rem;
+    }
+  }
+  

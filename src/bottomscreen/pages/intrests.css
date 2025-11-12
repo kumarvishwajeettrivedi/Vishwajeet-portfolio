@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Noto+Sans+JP:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Sankofa+Display&family=Sen:wght@400..800&family=Yarndings+20&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Kanit', 'Noto Sans', 'Sen', sans-serif;
+}
+
+.interests-section {
+  background: #fdf9ec;
+  padding: 2rem 3rem;
+  color: #2b1e1f;
+  overflow: hidden;
+}
+
+.interests-title {
+  font-size: 2.1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  padding-left: 0.5rem;
+  letter-spacing: 0.5px;
+}
+
+/* 🎨 Horizontal scroll area */
+.interests-scroll {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 1rem;
+}
+
+/* 🪄 Hide scrollbar (webkit & firefox) */
+.interests-scroll::-webkit-scrollbar {
+  display: none;
+}
+.interests-scroll {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* 🖼️ Card */
+.interest-card {
+  flex: 0 0 auto;
+  width: 320px;
+  background: #f9f3e2;
+  border: 1.5px solid rgba(166, 123, 123, 0.3);
+  border-radius: 1.5rem;
+  transition: all 0.35s ease;
+  text-align: center;
+  overflow: hidden;
+  text-decoration: none; /* remove underline */
+  color: inherit;
+  cursor: pointer;
+}
+
+
+/* 🖌️ Image container */
+.interest-image {
+  height: 160px;
+  border-radius: 1rem;
+  margin: 0.4rem;
+  background-color: #875858;
+  background-size: cover;
+  background-position: center;
+  transition: all 0.4s ease;
+}
+
+.interest-card:hover .interest-image {
+  transform: scale(1.02);
+  filter: brightness(1.05);
+}
+
+/* 🎵 Label + Icon Line */
+.interest-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0.8rem 0 1.2rem 0;
+}
+
+.interest-label {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #3c2a2a;
+  letter-spacing: 0.3px;
+  font-family: "Poppins", sans-serif;
+}
+
+.interest-icon {
+  color: #5a3d3d;
+  margin-top: 2px;
+  transition: transform 0.25s ease;
+}
+
+
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .interests-title {
+    font-size: 1.8rem;
+  }
+
+  .interest-card {
+    width: 280px;
+  }
+
+  .interest-label {
+    font-size: 0.85rem;
+    font-weight: 700;
+  }
+
+  .interest-image {
+    height: 130px;
+  }
+}
+
+@media (max-width: 480px) {
+  .interests-section {
+    padding: 1rem;
+  }
+
+  .interest-card {
+    width: 250px;
+  }
+
+  .interest-label {
+    font-size: 0.85rem;
+    font-weight: 700;
+  }
+}

@@ -1,0 +1,147 @@
+.mobileNav {
+  display: none;
+}
+
+/* -------- MOBILE VIEW ONLY -------- */
+@media (max-width: 768px) {
+  .mobileNav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #f6eed9;
+    border-bottom: 1.4px solid #945657;
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+    padding: 1.2rem 1.3rem;
+    z-index: 9999;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.04);
+  }
+
+  /* Top text section */
+  .mobileNav-top {
+    width: 100%;
+  }
+
+  .mobile-info {
+    text-align: left;
+    width: 100%;
+  }
+
+  .mobile-name {
+    font-family: "Kanit", sans-serif;
+    font-size: 2rem;
+    font-weight: 600;
+    color: #000;
+    letter-spacing: 0.2rem;
+    line-height: 1.2;
+  }
+
+  .mobile-subinfo {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-top: 0.15rem;
+    flex-wrap: wrap;
+  }
+
+  .mobile-location,
+  .mobile-role {
+    font-family: "Noto Sans", sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #4e4343;
+    line-height: 1.2;
+  }
+
+  .mobile-dot {
+    font-size: 0.8rem;
+    color: #6b5c5c;
+    display: flex;
+    align-items: center; /* centers dot vertically */
+    margin: 0;
+  }
+
+  /* Icons section */
+  .mobile-icons {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    margin-top: 0.8rem;
+  }
+
+  .icon-circle {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e1c3be;
+    text-decoration: none;
+  }
+
+ 
+  .icon {
+    font-size: 1.4rem;
+    color: white;
+  }
+}
+
+/* -------- SMALL SCREEN (max-width: 480px) -------- */
+@media (max-width: 480px) {
+  .mobileNav {
+    padding: 0.8rem 0.9rem;
+  }
+
+  .mobile-name {
+    font-size: 1.3rem;
+    margin-bottom: -2%;
+  }
+
+  .mobile-location,
+  .mobile-role {
+    font-size: 0.85rem;
+  }
+
+  .icon-circle {
+    width: 40px;
+    height: 40px;
+  }
+
+  .icon {
+    font-size: 1.2rem;
+  }
+}
+
+/* -------- VERY SMALL SCREEN (max-width: 360px) -------- */
+@media (max-width: 360px) {
+  .mobileNav {
+    padding: 0.6rem 0.7rem;
+  }
+
+  .mobile-name {
+    font-size: 0.95rem;
+  }
+
+  .mobile-location,
+  .mobile-role {
+    font-size: 0.75rem;
+  }
+
+  .icon-circle {
+    width: 34px;
+    height: 34px;
+    box-shadow: 1px 1px 0px #945657;
+  }
+
+  .icon {
+    font-size: 1rem;
+  }
+}
+  

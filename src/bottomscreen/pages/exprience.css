@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Noto+Sans+JP:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Sankofa+Display&family=Sen:wght@400..800&family=Yarndings+20&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Kanit', 'Noto Sans', 'Sen', sans-serif;
+}
+
+.timeline-wrapper {
+  background: #fdf9ec;
+  border-radius: 30px 30px 0 0;
+  padding: 2.5rem 3rem;
+  margin: 0 auto;
+  max-width: 1200px;
+  box-sizing: border-box;
+}
+
+/* ===== Timeline Line & Dots ===== */
+.timeline {
+  position: relative;
+  margin: 0 auto;
+  max-width: 1050px;
+}
+
+.timeline-title {
+  font-size: 2.3rem;
+  font-weight: 600;
+  color: #2b1e1f;
+  margin-bottom: 2.5rem;
+  text-align: left;
+  padding-left: 15px;
+}
+
+.timeline-line {
+  position: absolute;
+  top: 3.5rem;
+  left: 55px;
+  width: 3px;
+  height: calc(100% - 5rem);
+  background: rgba(148, 86, 87, 0.5);
+  border-radius: 4px;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 3rem;
+  padding-left: 100px;
+}
+
+.timeline-dot {
+  position: absolute;
+  top: 20px;
+  left: 47px;
+  width: 18px;
+  height: 18px;
+  background: #a86d6d;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px rgba(148, 86, 87, 0.2);
+}
+
+/* ===== Card Style ===== */
+.timeline-content {
+  background: #f6eed9;
+  border-radius: 16px;
+  padding: 1rem 1.8rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid rgba(148, 86, 87, 0.5);
+}
+
+
+
+.timeline-year {
+  display: inline-block;
+  background: #cb8a8a;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.3rem 0.9rem;
+  border-radius: 6px;
+  margin-bottom: 0.6rem;
+}
+
+.timeline-content h3 {
+  font-size: 1.3rem;
+  color: #2b1e1f;
+  margin-bottom: -3%;
+}
+
+.timeline-company {
+  font-size: 0.95rem;
+  color: #5a4949;
+  margin-bottom: 0.6rem;
+}
+
+.timeline-content ul {
+  margin: 0.4rem 0 1rem 1.2rem;
+  padding: 0;
+}
+
+.timeline-content li {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #4a4040;
+  margin-bottom: 0.35rem;
+}
+
+/* ===== Button ===== */
+.timeline-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #a86d6d;
+  color: #fff;
+  padding: 0.45rem 1rem;
+  font-size: 0.9rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.timeline-btn:hover {
+  background: #8d5858;
+  transform: translateY(-2px);
+}
+
+.arrow-icon {
+  transition: transform 0.2s ease;
+}
+
+.timeline-btn:hover .arrow-icon {
+  transform: translateY(-1px) translateX(2px);
+}
+
+/* ===== Animation ===== */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 0.7s ease forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .timeline-wrapper {
+    padding: 1.2rem;
+    border-radius: 20px;
+  }
+
+  .timeline-line,
+  .timeline-dot {
+    display: none;
+  }
+
+  .timeline {
+    display: flex;
+    flex-direction: column;
+  
+  }
+
+  .timeline-item {
+    padding-left: 0;
+    margin-bottom: 2rem;
+
+  }
+
+  .timeline-title {
+    font-size: 1.9rem;
+    margin-bottom: 1.4rem;
+    margin-left: -5%;
+  }
+
+  .timeline-content {
+    padding: 0.5rem 1.2rem;
+  }
+
+  .timeline-content h3 {
+    font-size: 1.1rem;
+  }
+
+  .timeline-btn {
+    font-size: 0.85rem;
+  }
+}
+
+/* Tiny devices (iPhone SE etc.) */
+@media (max-width: 390px) {
+  .timeline-wrapper {
+    padding: 0.6rem;
+  }
+
+  .timeline-title {
+    font-size: 1.6rem;
+  }
+
+  .timeline-content {
+    padding: 1rem 1.1rem;
+  }
+
+  .timeline-content li {
+    font-size: 0.88rem;
+  }
+
+  .timeline-btn {
+    padding: 0.4rem 0.9rem;
+  }
+}
