@@ -5,7 +5,7 @@ import "./exprience.css";
 const experiences = [
   {
     year: "Jul 2025 – Present",
-    title: "Software Development Engineer II",
+    title: "Software Development Engineer",
     company: "Logizee Solutions LLP (Dasho)",
     location: "Pune, India",
     link: "https://dasho.in",
